@@ -1,5 +1,11 @@
 # Listas - LOP (Linguagem de Programação)
 
-## Lista 01
+## 1º Semestre 2026
 
-### Exercício 01
+### Tecnologias
+Linguagem C
+DevC++
+### Como Testar
+Clone o repositório
+Abra o arquivo .c com o DevC++
+Pressione F11 para compilar e executar
